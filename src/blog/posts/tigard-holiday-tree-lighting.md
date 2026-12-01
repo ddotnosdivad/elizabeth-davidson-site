@@ -3,17 +3,13 @@ title: "Tigard Holiday Tree Lighting and Victorian Christmas at the John Tigard 
 date: 2026-11-30
 description: "Tigard's holiday weekend: the tree lighting and market at Universal Plaza on Friday, December 4, and Victorian Christmas at the John Tigard House December 5."
 image: /assets/img/blog/tigard-holiday-tree-lighting.webp
-imageAlt: "Red and white trim, scalloped shingles and a picket fence on the front of the 1880 John Tigard House in Tigard, Oregon"
-imageCredit: "Photo: M.O. Stevens / Wikimedia Commons, CC BY 3.0"
-imageLicense: "https://creativecommons.org/licenses/by/3.0"
+imageAlt: "The 1880 John Tigard House behind its white picket fence, with a Victorian Christmas Saturday Dec. 5th banner, Tigard"
 section: city-guides
 cities: ["Tigard"]
 ---
 If you're looking for one weekend to kick off the holidays in Tigard, this is it. On Friday evening, December 4, downtown lights its tree at Universal Plaza with a holiday market, carolers and a visit from Santa. Then on Saturday afternoon, December 5, the Tigard Historical Association opens the 1880 John Tigard House for its Victorian Christmas. Two days, two very different kinds of holiday cheer, and both right here in town.
 
-![Red and white trim, scalloped shingles and a picket fence on the front of the 1880 John Tigard House in Tigard, Oregon](/assets/img/blog/tigard-holiday-tree-lighting.webp)
-
-*Photo: M.O. Stevens / Wikimedia Commons, CC BY 3.0 ([source](https://commons.wikimedia.org/wiki/File:John_W._Tigard_House_Tigard_Oregon_front.JPG))*
+![The 1880 John Tigard House behind its white picket fence, with a Victorian Christmas Saturday Dec. 5th banner, Tigard](/assets/img/blog/tigard-holiday-tree-lighting.webp)
 
 ## Quick facts
 
@@ -57,6 +53,8 @@ The City of Tigard picks up the story: by August 1979 the house had been relocat
 Inside, the Association says the parlor is furnished as it might have been when the Tigards first lived there, and the kitchen shows how food was prepared and laundry was done in the early 1900s. A Christmas open house is a lovely way to see it.
 
 ### Getting there
+
+![The East Butte Heritage Park sign among tall pines beside a curving path, Tigard](/assets/img/blog/tigard-east-butte-heritage-park.webp)
 
 The house sits on the grounds of East Butte Heritage Park, a 3-acre city park at Canterbury Lane and SW 103rd Avenue with trails, a small play structure, picnic tables and interpretive signage. The city lists street parking adjacent to the park, and the park itself is open daily from dawn to dusk.
 

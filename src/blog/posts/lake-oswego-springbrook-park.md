@@ -3,13 +3,13 @@ title: "Springbrook Park Lake Oswego: A Winter Walk in the Woods"
 date: 2026-11-30
 description: "Springbrook Park is 52.27 acres of natural area in Lake Oswego's Uplands neighborhood, with 2.1 miles of soft-surface trails. My guide to a winter walk there."
 image: /assets/img/blog/lake-oswego-springbrook-park.webp
-imageAlt: "Evergreen forest canopy and rooftops under a blue sky, with snow-capped Mount Hood on the horizon, Lake Oswego"
+imageAlt: "A paved trail through bare trees and yellow fall leaves in Springbrook Park, Lake Oswego"
 section: city-guides
 cities: ["Lake Oswego"]
 ---
 When the holiday lights go up and the days get short, I start craving a walk under tall trees. In Lake Oswego, one of my favorite places for that is Springbrook Park, a 52-acre natural area tucked into the Uplands neighborhood. It isn't a park of ball fields and big lawns. It's woods, soft-surface trails and quiet, and on a gray December afternoon that is exactly what I'm looking for.
 
-![Evergreen forest canopy and rooftops under a blue sky, with snow-capped Mount Hood on the horizon, Lake Oswego](/assets/img/blog/lake-oswego-springbrook-park.webp)
+![A paved trail through bare trees and yellow fall leaves in Springbrook Park, Lake Oswego](/assets/img/blog/lake-oswego-springbrook-park.webp)
 
 ## Quick facts
 
@@ -33,6 +33,8 @@ What I love about Springbrook is how simple it is. The inventory counts one play
 With 2.1 miles of trails, you can take a short walk before dinner or wander a bit longer on a weekend morning. Because the trails are soft surface, I'd bring shoes with good tread this time of year. And since the city's map is a PDF right on the park page, it's easy to pull it up on your phone before you head out.
 
 ## Getting there
+
+![The weathered Welcome to Springbrook Park sign listing park rules among fallen leaves, Lake Oswego](/assets/img/blog/lake-oswego-springbrook-park-sign.webp)
 
 The park's address is 2899 Diane Drive, in the Uplands neighborhood on the north side of the city. One thing worth knowing ahead of time: the city's facility inventory lists zero parking stalls for Springbrook Park, so plan your arrival with that in mind, or walk or bike in from nearby.
 

@@ -3,17 +3,13 @@ title: "The Smock House: Sherwood's Oldest Building"
 date: 2026-11-30
 description: "Built in 1868 by J.C. Smock and moved twice, the Smock House is Sherwood's oldest structure. Here's its story and how to visit the Heritage Center."
 image: /assets/img/blog/sherwood-smock-house.webp
-imageAlt: "Older wood-frame houses and a white picket fence along a street in downtown Sherwood, Oregon"
-imageCredit: "Photo: dreid1987 / Wikimedia Commons, CC BY 3.0"
-imageLicense: "https://creativecommons.org/licenses/by/3.0"
+imageAlt: "The red Morback House with the Sherwood Heritage Center sign naming the Smock and Morback houses, Old Town Sherwood"
 section: city-guides
 cities: ["Sherwood"]
 ---
 Most buildings stay put for their whole lives. Not the Smock House! Sherwood's oldest structure was built in 1868, moved in 1889, and moved again more than a century later to the spot where you can visit it today. I love a building with a little wanderlust, so this week I'm sharing the story of this 1868 house in Old Town Sherwood.
 
-![Older wood-frame houses and a white picket fence along a street in downtown Sherwood, Oregon](/assets/img/blog/sherwood-smock-house.webp)
-
-*Photo: dreid1987 / Wikimedia Commons, CC BY 3.0 ([source](https://commons.wikimedia.org/wiki/File:Downtown_-_panoramio_-_dreid1987.jpg))*
+![The red Morback House with the Sherwood Heritage Center sign naming the Smock and Morback houses, Old Town Sherwood](/assets/img/blog/sherwood-smock-house.webp)
 
 ## Quick facts
 
@@ -50,6 +46,8 @@ The Sherwood Historical Society describes the Smock House and the Morback House 
 The Morback House is a Queen Anne-style home built in 1892, originally the J. E. Morback Residence. Over the years it has served Sherwood as City Hall, the library and the police station, and the city's library history notes that by 1969 the library had moved into its basement. Today it houses the Sherwood Historical Museum. The society even mentions rumors of a jail cell under the porch from its police station days, and notes that some say Joseph Edward Morback's ghost still walks the stairs!
 
 ## Planning your visit
+
+![Flags above the World War II memorial at Veterans Memorial Park in Old Town Sherwood](/assets/img/blog/sherwood-veterans-park.webp)
 
 - **Hours:** Wednesday and Saturday, 1:00 to 4:00 p.m., or by special arrangement for groups, according to the Sherwood Historical Society
 - **Where:** in Old Town Sherwood, on the same block as Veterans' Park, at Main and First
