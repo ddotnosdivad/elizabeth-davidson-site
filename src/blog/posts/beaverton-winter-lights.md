@@ -3,16 +3,13 @@ title: "Beaverton Winter Lights and Tree Lighting at City Park"
 date: 2026-11-30
 description: "Beaverton's Winter Lights & Tree Lighting is Friday, December 4 at City Park: winter markets, performances, a 7 pm lighting and displays through January 3."
 image: /assets/img/blog/beaverton-winter-lights.webp
-imageAlt: "Bare winter trees in front of the brick and glass Beaverton City Library under a stormy February sky in downtown Beaverton"
-imageCredit: "Photo: Steve Morgan / Wikimedia Commons, CC BY-SA 4.0"
-imageLicense: "https://creativecommons.org/licenses/by-sa/4.0"
+imageAlt: "A tree trunk wrapped in multicolored holiday lights beside a glowing path of light arches on a snowy winter night"
 section: city-guides
 cities: ["Beaverton"]
 ---
 Mark your calendar for Friday, December 4! That's the night Beaverton City Park turns into a winter market, a stage and, at 7:00 pm, the spot where the city lights its tree. And if you can't make it that evening, the light displays stay up in the park through January 3, so there's a whole season to stroll through them.
 
-![Bare winter trees in front of the brick and glass Beaverton City Library under a stormy February sky in downtown Beaverton](/assets/img/blog/beaverton-winter-lights.webp)
-*Photo: Steve Morgan / Wikimedia Commons, CC BY-SA 4.0 ([source](https://commons.wikimedia.org/wiki/File:Beaverton_City_Library_from_SW_in_Feb_2020.jpg))*
+![A tree trunk wrapped in multicolored holiday lights beside a glowing path of light arches on a snowy winter night](/assets/img/blog/beaverton-winter-lights.webp)
 
 ## Quick facts
 

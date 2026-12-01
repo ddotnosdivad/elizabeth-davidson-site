@@ -3,13 +3,13 @@ title: "West Linn Holiday Parade and Tree Lighting in Historic Willamette"
 date: 2026-11-30
 description: "West Linn's Light Up the Night parade and Main Street tree lighting on Dec 5, plus the Winter in Willamette Holiday Market Dec 12: times, parking and closures."
 image: /assets/img/blog/west-linn-holiday-parade-tree-lighting.webp
-imageAlt: "Two-story false-front shop buildings under a blue sky along Willamette Falls Drive in the Historic Willamette district of West Linn"
+imageAlt: "A crowd gathered at night around a tall holiday tree glowing with colorful lights and topped with a star"
 section: city-guides
 cities: ["West Linn"]
 ---
 There's something about a small main street lit up for the holidays that makes December feel like December. This year West Linn is doing it in a big way: the city's "Light Up the Night" Holiday Parade and Historic Willamette Main Street's tree lighting are joining forces for one festive evening on Saturday, December 5, and the Winter in Willamette Holiday Market follows a week later. Here's how to plan your trip down to Willamette Falls Drive.
 
-![Two-story false-front shop buildings under a blue sky along Willamette Falls Drive in the Historic Willamette district of West Linn](/assets/img/blog/west-linn-holiday-parade-tree-lighting.webp)
+![A crowd gathered at night around a tall holiday tree glowing with colorful lights and topped with a star](/assets/img/blog/west-linn-holiday-parade-tree-lighting.webp)
 
 ## Quick facts
 

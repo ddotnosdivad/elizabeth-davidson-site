@@ -3,15 +3,13 @@ title: "Wilsonville Tree Lighting and Winterfest at Town Center Park"
 date: 2026-11-30
 description: "Wilsonville's Community Tree Lighting is Thursday, Dec. 3 at 5 pm in Town Center Park, plus the Winterfest toy drive and Letters to Winter Wonderland."
 image: /assets/img/blog/wilsonville-tree-lighting-winterfest.webp
-imageAlt: "Concrete seating terraces and young trees in Town Center Park, with the granite wall and flagpoles of the Oregon Korean War Memorial behind, Wilsonville"
-imageCredit: "Photo: M.O. Stevens / Wikimedia Commons"
+imageAlt: "A tall holiday tree strung with golden lights and ornaments against a deep blue evening sky"
 section: city-guides
 cities: ["Wilsonville"]
 ---
 December in Wilsonville starts with a glow! This Thursday, December 3, the city's annual Community Tree Lighting fills Town Center Park with hot cocoa, choir music and a visit from Santa, and it's the centerpiece of a whole season of Winterfest traditions. There's still time to drop off a toy for the holiday drive, and the Letters to Winter Wonderland station opens today. Here's everything you need to plan your week.
 
-![Concrete seating terraces and young trees in Town Center Park, with the granite wall and flagpoles of the Oregon Korean War Memorial behind, Wilsonville](/assets/img/blog/wilsonville-tree-lighting-winterfest.webp)
-*Photo: M.O. Stevens / Wikimedia Commons ([source](https://commons.wikimedia.org/wiki/File:Oregon_Korean_War_Memorial_wide.JPG))*
+![A tall holiday tree strung with golden lights and ornaments against a deep blue evening sky](/assets/img/blog/wilsonville-tree-lighting-winterfest.webp)
 
 ## Quick facts
 
